@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fondo -->
+    <ImageView
+        android:id="@+id/imgFondo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/Fondo"
+        android:scaleType="centerCrop"/>
+
+    <!-- Overlay oscuro -->
+    <View
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorOverlay"/>
+
+    <!-- Contenedor -->
+    <LinearLayout
+        android:id="@+id/contenedorLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <!-- RENACE -->
+        <TextView
+            android:id="@+id/txtRenaceLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RENACE"
+            android:textColor="@color/colorWhite"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="15dp"/>
+
+        <ImageView
+            android:id="@+id/imgLogin"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/logo_renace"
+            android:contentDescription="Logo"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/txtTituloLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Iniciar Sesión"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorWhite"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="25dp" />
+
+        <!-- Usuario -->
+        <EditText
+            android:id="@+id/edtUsuarioLogin"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Usuario"
+            android:padding="15dp"
+            android:background="@drawable/input_login"
+            android:textColor="@color/colorTextDark"
+            android:textColorHint="@color/colorGray"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Contraseña -->
+        <EditText
+            android:id="@+id/edtPasswordLogin"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Contraseña"
+            android:padding="15dp"
+            android:background="@drawable/input_login"
+            android:textColor="@color/colorTextDark"
+            android:textColorHint="@color/colorGray"
+            android:inputType="textPassword"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Botón Login -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Iniciar Sesión"
+            android:textStyle="bold"
+            android:textColor="@color/colorWhite"
+            android:background="@drawable/boton_ingresar"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Texto Registrarse -->
+        <TextView
+            android:id="@+id/txtRegistrar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿No tienes cuenta? Regístrate"
+            android:textSize="16sp"
+            android:textColor="@color/colorSecondary"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</RelativeLayout>

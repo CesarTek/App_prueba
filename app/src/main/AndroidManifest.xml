@@ -12,6 +12,39 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Lo_que_sea5">
         <activity
+            android:name=".acercaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".noticiasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".puntosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".voluntariosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".donaciones_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".menu_principalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".recuperacion_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".verificacionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".registro_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".login1Activity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginInicio_Activity"
+            android:exported="false" />
+        <activity
             android:name=".clase_Activity5"
             android:exported="false" />
         <activity
