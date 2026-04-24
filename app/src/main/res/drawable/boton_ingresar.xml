@@ -1,7 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shape xmlns:android="http://schemas.android.com/apk/res/android">
-    <solid android:color="@color/black"/>
-    <corners android:radius="15dp"/>
-    <stroke android:color="@color/white"
-            android:width="3dp"/>
-</shape>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape>
+            <solid android:color="@color/colorButtonDark"/>
+            <corners android:radius="20dp"/>
+        </shape>
+    </item>
+
+    <item>
+        <shape>
+            <solid android:color="@color/colorButton"/>
+            <corners android:radius="20dp"/>
+        </shape>
+    </item>
+
+</selector>

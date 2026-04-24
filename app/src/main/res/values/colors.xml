@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorLightGray">#F2F2F2</color>
+    <color name="colorGray">#BDBDBD</color>
+    <color name="colorTextDark">#1E1E1E</color>
+    <color name="colorTextLight">#FFFFFF</color>
+    <color name="colorPrimary">#0E5E6F</color>
+    <color name="colorPrimaryDark">#083B45</color>
+    <color name="colorSecondary">#4CB9E7</color>
+    <color name="colorAction">#F57C00</color>
+    <color name="colorActionDark">#E65100</color>
+    <color name="colorSuccess">#4CAF50</color>
+    <color name="colorSuccessDark">#2E7D32</color>
+    <color name="colorOverlay">#66000000</color>
+    <color name="colorButton">#0E5E6F</color>
+    <color name="colorButtonDark">#083B45</color>
 </resources>
