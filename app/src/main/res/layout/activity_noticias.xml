@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fondo -->
+    <ImageView
+        android:id="@+id/imgFondoNoticias"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/Fondo"
+        android:scaleType="centerCrop"/>
+
+    <!-- Overlay -->
+    <View
+        android:id="@+id/overlayNoticias"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorOverlay"/>
+
+    <!-- Contenido -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/contenedorNoticias"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Encabezado -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="25dp">
+
+                <ImageView
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:src="@drawable/ic_noticias"
+                    android:contentDescription="Noticias"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Noticias e Información"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorWhite"
+                    android:layout_marginStart="15dp"/>
+            </LinearLayout>
+
+            <!-- Descripción -->
+            <TextView
+                android:id="@+id/txtDescripcionNoticias"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Infórmate sobre alertas, recomendaciones y contactos de emergencia."
+                android:textColor="@color/colorLightGray"
+                android:textSize="16sp"
+                android:textAlignment="center"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Noticia 1 -->
+            <LinearLayout
+                android:id="@+id/cardNoticia1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_menu"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:layout_marginBottom="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🔥 Alerta por Incendios"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextDark"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Se recomienda evitar quemas y reportar cualquier foco de incendio a las autoridades."
+                    android:textSize="15sp"
+                    android:textColor="@color/colorTextDark"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+            <!-- Noticia 2 -->
+            <LinearLayout
+                android:id="@+id/cardNoticia2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_menu"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:layout_marginBottom="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🌊 Alerta por Inundaciones"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextDark"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="En caso de inundación, mantén documentos importantes en bolsas plásticas y aléjate de ríos."
+                    android:textSize="15sp"
+                    android:textColor="@color/colorTextDark"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+            <!-- Recomendaciones -->
+            <LinearLayout
+                android:id="@+id/cardRecomendaciones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_menu"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:layout_marginBottom="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✅ Recomendaciones Generales"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextDark"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Tener una mochila de emergencia\n• Agua potable y alimentos\n• Linterna y baterías\n• Botiquín básico\n• Ropa abrigada"
+                    android:textSize="15sp"
+                    android:textColor="@color/colorTextDark"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+            <!-- Contactos -->
+            <LinearLayout
+                android:id="@+id/cardContactos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_menu"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:layout_marginBottom="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📞 Contactos de Emergencia"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextDark"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bomberos: 119\nPolicía: 110\nAmbulancia: 118\nDefensa Civil: 800-XXXX"
+                    android:textSize="15sp"
+                    android:textColor="@color/colorTextDark"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+            <!-- Botón volver -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnVolverMenuNoticias"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Volver al Menú"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textColor="@color/colorWhite"
+                android:background="@drawable/boton_ingresar"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fondo -->
+    <ImageView
+        android:id="@+id/imgFondoDonaciones"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fondo_menus"
+        android:scaleType="centerCrop"/>
+
+    <!-- Overlay -->
+    <View
+        android:id="@+id/overlayDonaciones"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorOverlay"/>
+
+    <!-- Contenido -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/contenedorDonaciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Encabezado -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="25dp">
+
+                <ImageView
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:src="@drawable/ic_donaciones"
+                    android:contentDescription="Donaciones"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Donaciones"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorWhite"
+                    android:layout_marginStart="15dp"/>
+            </LinearLayout>
+
+            <!-- Card Alimentos -->
+            <LinearLayout
+                android:id="@+id/cardAlimentos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_menu"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:layout_marginBottom="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🍞 Donación de Alimentos"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextDark"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Arroz, fideos, azúcar, aceite, agua, enlatados."
+                    android:textSize="15sp"
+                    android:textColor="@color/colorTextDark"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+            <!-- Card Ropa -->
+            <LinearLayout
+                android:id="@+id/cardRopa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_menu"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:layout_marginBottom="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="👕 Donación de Ropa"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextDark"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ropa en buen estado, frazadas, calzados y abrigo."
+                    android:textSize="15sp"
+                    android:textColor="@color/colorTextDark"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+            <!-- Card Dinero -->
+            <LinearLayout
+                android:id="@+id/cardDinero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_menu"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:layout_marginBottom="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💰 Donación de Dinero"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextDark"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cuenta oficial de la Gobernación para apoyar emergencias."
+                    android:textSize="15sp"
+                    android:textColor="@color/colorTextDark"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:id="@+id/txtCuenta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cuenta: 1234567890 - Banco Unión"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorPrimary"
+                    android:layout_marginTop="10dp"/>
+            </LinearLayout>
+
+            <!-- Botón volver -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnVolverMenu"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Volver al Menú"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textColor="@color/colorWhite"
+                android:background="@drawable/boton_ingresar"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

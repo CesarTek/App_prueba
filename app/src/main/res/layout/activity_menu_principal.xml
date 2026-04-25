@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fondo -->
+    <ImageView
+        android:id="@+id/imgFondoMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fondo_menu"
+        android:scaleType="centerCrop" />
+
+    <!-- Overlay -->
+    <View
+        android:id="@+id/overlayMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorOverlay" />
+
+    <!-- Contenido -->
+    <LinearLayout
+        android:id="@+id/contenedorMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Encabezado -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="25dp">
+
+            <ImageView
+                android:id="@+id/imgLogoMenu"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/logo_renace"
+                android:scaleType="fitCenter" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="15dp">
+
+                <TextView
+                    android:id="@+id/txtRenaceMenu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RENACE"
+                    android:textColor="@color/colorWhite"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtSubtituloMenu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Menú Principal"
+                    android:textColor="@color/colorLightGray"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Tarjeta Donaciones -->
+        <LinearLayout
+            android:id="@+id/cardDonaciones"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="@drawable/card_menu"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_donaciones"
+                android:contentDescription="Donaciones" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Donaciones"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextDark"
+                android:layout_marginStart="15dp" />
+        </LinearLayout>
+
+        <!-- Tarjeta Voluntarios -->
+        <LinearLayout
+            android:id="@+id/cardVoluntarios"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="@drawable/card_menu"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_voluntarios"
+                android:contentDescription="Voluntarios" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voluntarios"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextDark"
+                android:layout_marginStart="15dp" />
+        </LinearLayout>
+
+        <!-- Tarjeta Puntos -->
+        <LinearLayout
+            android:id="@+id/cardPuntos"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="@drawable/card_menu"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_puntos"
+                android:contentDescription="Puntos" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Puntos de Recolección"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextDark"
+                android:layout_marginStart="15dp" />
+        </LinearLayout>
+
+        <!-- Tarjeta Noticias -->
+        <LinearLayout
+            android:id="@+id/cardNoticias"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="@drawable/card_menu"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_noticias"
+                android:contentDescription="Noticias" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Noticias e Información"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorTextDark"
+                android:layout_marginStart="15dp" />
+        </LinearLayout>
+
+        <!-- Botón salir -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSalir"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Salir"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="@color/colorWhite"
+            android:background="@drawable/boton_ingresar"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</RelativeLayout>

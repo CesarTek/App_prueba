@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fondo -->
+    <ImageView
+        android:id="@+id/imgFondoRegistro"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/Fondo"
+        android:scaleType="centerCrop"/>
+
+    <!-- Overlay oscuro -->
+    <View
+        android:id="@+id/overlayRegistro"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorOverlay"/>
+
+    <!-- Contenedor -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/contenedorRegistro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="20dp">
+
+            <!-- RENACE -->
+            <TextView
+                android:id="@+id/txtRenaceRegistro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RENACE"
+                android:textColor="@color/colorWhite"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- Logo -->
+            <ImageView
+                android:id="@+id/imgRegistro"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:src="@drawable/logo_renace"
+                android:scaleType="fitCenter"
+                android:contentDescription="Logo" />
+
+            <!-- Título -->
+            <TextView
+                android:id="@+id/txtTituloRegistro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Crear Cuenta"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorWhite"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="25dp" />
+
+            <!-- Nombre -->
+            <EditText
+                android:id="@+id/edtNombre"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Nombre Completo"
+                android:padding="15dp"
+                android:background="@drawable/input_login"
+                android:textColor="@color/colorTextDark"
+                android:textColorHint="@color/colorGray"
+                android:inputType="textPersonName"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Usuario -->
+            <EditText
+                android:id="@+id/edtUsuario"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Usuario"
+                android:padding="15dp"
+                android:background="@drawable/input_login"
+                android:textColor="@color/colorTextDark"
+                android:textColorHint="@color/colorGray"
+                android:inputType="textPersonName"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Contraseña -->
+            <EditText
+                android:id="@+id/edtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Contraseña"
+                android:padding="15dp"
+                android:background="@drawable/input_login"
+                android:textColor="@color/colorTextDark"
+                android:textColorHint="@color/colorGray"
+                android:inputType="textPassword"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Confirmar contraseña -->
+            <EditText
+                android:id="@+id/edtConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Confirmar Contraseña"
+                android:padding="15dp"
+                android:background="@drawable/input_login"
+                android:textColor="@color/colorTextDark"
+                android:textColorHint="@color/colorGray"
+                android:inputType="textPassword"
+                android:layout_marginBottom="25dp"/>
+
+            <!-- Botón Registrar -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnRegistrar"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Registrar"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:textColor="@color/colorWhite"
+                android:background="@drawable/boton_ingresar"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Texto volver al login -->
+            <TextView
+                android:id="@+id/txtVolverLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="¿Ya tienes cuenta? Inicia sesión"
+                android:textSize="16sp"
+                android:textColor="@color/colorSecondary"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

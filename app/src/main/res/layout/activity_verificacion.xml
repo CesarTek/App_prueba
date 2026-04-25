@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fondo -->
+    <ImageView
+        android:id="@+id/imgFondoVerificacion"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/Fondo"
+        android:scaleType="centerCrop"/>
+
+    <!-- Overlay oscuro -->
+    <View
+        android:id="@+id/overlayVerificacion"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorOverlay"/>
+
+    <!-- Contenido -->
+    <LinearLayout
+        android:id="@+id/contenedorVerificacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <!-- RENACE -->
+        <TextView
+            android:id="@+id/txtRenaceVerificacion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RENACE"
+            android:textColor="@color/colorWhite"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/imgVerificacion"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@drawable/logo_renace"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logo"/>
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/txtTituloVerificacion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Verificación"
+            android:textColor="@color/colorWhite"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Subtitulo -->
+        <TextView
+            android:id="@+id/txtDescripcionVerificacion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ingresa el código enviado para verificar tu cuenta"
+            android:textColor="@color/colorLightGray"
+            android:textSize="16sp"
+            android:textAlignment="center"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Código -->
+        <EditText
+            android:id="@+id/edtCodigo"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Código de verificación"
+            android:padding="15dp"
+            android:background="@drawable/input_login"
+            android:textColor="@color/colorTextDark"
+            android:textColorHint="@color/colorGray"
+            android:inputType="number"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Botón Verificar -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnVerificar"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Verificar"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:textColor="@color/colorWhite"
+            android:background="@drawable/boton_ingresar"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Reenviar código -->
+        <TextView
+            android:id="@+id/txtReenviar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿No recibiste el código? Reenviar"
+            android:textColor="@color/colorSecondary"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
